@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-204629-87D5-ErdosSelfridgeEventuallyExceedsEveryFixedPower",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6aa5cd11b207061ba097252fb48529a8f98c9748ea3813441022e797f0f85502",
+      "source": {
+        "revision": "809847db7c57f96a719366382858afcaca23c1e7",
+        "path": "README.md",
+        "sha256": "1b7f556e266d1336340ee358b3d65acf3fc8f40bab4f2fe2af327b1d7980d140",
+        "authors": [
+          "E. F. Ecklund Jr.",
+          "Paul Erdős",
+          "J. L. Selfridge"
+        ],
+        "locator": "Printed p. 648 (PDF p. 2), equation (3) and the threshold in the preceding sentence.",
+        "prior_credit": "Ecklund, Erdős, and Selfridge posed the conjecture. Granville and Ramaré’s Theorem 8 and Konyagin’s Theorem 1 each give a lower bound that implies it."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every nonnegative integer $d$, is there a threshold $K(d)$ such that $g(k)>k^d$ for every integer $k>K(d)$?",
+          "title": "The Erdős–Selfridge function eventually exceeds every fixed power",
+          "value": "A formal statement identifies the full range covered by the later lower bounds."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $d$，是否存在阈值 $K(d)$，使每个整数 $k>K(d)$ 都满足 $g(k)>k^d$？",
+          "title": "Erdős–Selfridge 函数最终超过任意固定幂",
+          "value": "形式化可精确核对后续下界覆盖的全部量词。"
+        }
+      }
+    }
+  }
 }
